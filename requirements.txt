@@ -1,0 +1,4 @@
+streamlit
+validators
+beautifulsoup4
+requests
